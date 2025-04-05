@@ -18,7 +18,4 @@ services:
 
 volumes:
   torcolodb:
-
-networks:
-  torcolo:
 ```
